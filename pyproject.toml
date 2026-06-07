@@ -1,0 +1,19 @@
+[project]
+name = "rockyzone-studio"
+version = "0.1.0"
+description = "RockyZone 出图工作台：面向 vintage 饰品上新的 AI 候选图生成工具。"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio",
+    "openai",
+    "google-genai",
+    "fal-client",
+    "volcengine-python-sdk[ark]",
+    "pillow",
+    "python-dotenv",
+    "httpx",
+]
+
+[tool.uv]
+package = false
